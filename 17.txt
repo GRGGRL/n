@@ -1,0 +1,12 @@
+# 17a) Write Data to CSV File
+# (Assumes df data frame exists)
+
+write.csv(df, "output.csv", row.names=FALSE)
+cat("Data written to 'output.csv' successfully.\n")
+
+# ---
+
+# 17b) Read CSV File and Display Contents
+
+cat("Contents of 'output.csv':\n")
+print(read.csv("output.csv"))

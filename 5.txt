@@ -1,0 +1,5 @@
+# 5) Linear Regression on cars Dataset
+
+model <- lm(dist ~ speed, data=cars)
+cat("Regression Model Summary:\n")
+print(summary(model))

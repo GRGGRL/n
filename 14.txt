@@ -1,0 +1,19 @@
+# 14a) User-Defined Function to Return Square of a Number
+
+square <- function(x){
+  return(x^2)
+}
+num <- as.numeric(readline("Enter number: "))
+cat("Square of", num, ":", square(num), "\n")
+
+# ---
+
+# 14b) Function to Return the Largest of Three Numbers
+
+largest <- function(a, b, c){
+  return(max(a, b, c))
+}
+a <- as.numeric(readline("Enter a: "))
+b <- as.numeric(readline("Enter b: "))
+c <- as.numeric(readline("Enter c: "))
+cat("Largest:", largest(a, b, c), "\n")

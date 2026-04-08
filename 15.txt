@@ -1,0 +1,12 @@
+# 15a) Convert Character String to Date Format
+
+date <- as.Date(readline("Enter date (YYYY-MM-DD): "))
+print(date)
+
+# ---
+
+# 15b) Calculate Number of Days Between Two Dates
+
+d1 <- as.Date(readline("Enter first date (YYYY-MM-DD): "))
+d2 <- as.Date(readline("Enter second date (YYYY-MM-DD): "))
+cat("Number of days between dates:", as.numeric(d2 - d1), "\n")

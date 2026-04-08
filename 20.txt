@@ -1,0 +1,12 @@
+# 20a) Scatter Plot of Speed vs Distance (cars dataset)
+
+plot(cars$speed, cars$dist,
+     main="Speed vs Distance",
+     xlab="Speed",
+     ylab="Distance")
+
+# ---
+
+# 20b) Correlation Between Speed and Distance
+
+cat("Correlation between speed and distance:", cor(cars$speed, cars$dist), "\n")

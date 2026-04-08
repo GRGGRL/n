@@ -1,0 +1,15 @@
+# 6a) Statistical Measures
+
+x <- as.numeric(strsplit(readline("Enter values (space-separated): "), " ")[[1]])
+cat("Mean:", mean(x), "\n")
+cat("Median:", median(x), "\n")
+cat("Variance:", var(x), "\n")
+cat("Standard Deviation:", sd(x), "\n")
+
+# ---
+
+# 6b) Quartiles and IQR
+
+cat("Quartiles:\n")
+print(quantile(x))
+cat("IQR:", IQR(x), "\n")

@@ -1,0 +1,11 @@
+# 1a) Select Specific Rows and Columns
+# (Assumes df is already created with Name and Marks columns)
+
+print(df[1:2, c("Name", "Marks")])
+
+# ---
+
+# 1b) Filter Rows Based on Condition
+
+val <- as.numeric(readline("Enter mark threshold: "))
+print(df[df$Marks > val, ])

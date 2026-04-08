@@ -1,0 +1,15 @@
+# 12a) Vector Operations
+
+x <- as.numeric(strsplit(readline("Enter 10 numbers: "), " ")[[1]])
+cat("Sum:", sum(x), "\n")
+cat("Mean:", mean(x), "\n")
+cat("Max:", max(x), "\n")
+cat("Min:", min(x), "\n")
+
+# ---
+
+# 12b) Sorting
+
+x <- as.numeric(strsplit(readline("Enter numbers: "), " ")[[1]])
+cat("Ascending:", sort(x), "\n")
+cat("Descending:", sort(x, decreasing=TRUE), "\n")

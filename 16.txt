@@ -1,0 +1,19 @@
+# 16a) Create Employee Data Frame
+
+n <- as.integer(readline("Enter number of employees: "))
+Name <- Dept <- Salary <- c()
+for(i in 1:n){
+  Name[i]   <- readline("Name: ")
+  Dept[i]   <- readline("Dept: ")
+  Salary[i] <- as.numeric(readline("Salary: "))
+}
+emp <- data.frame(Name, Dept, Salary)
+cat("Employee Data Frame:\n")
+print(emp)
+
+# ---
+
+# 16b) Display Employees with Salary Greater than 40000
+
+cat("\nEmployees with Salary > 40000:\n")
+print(emp[emp$Salary > 40000, ])

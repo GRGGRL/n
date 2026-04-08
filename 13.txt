@@ -1,0 +1,15 @@
+# 13a) Row & Column Sum
+
+vals <- as.numeric(strsplit(readline("Enter 9 elements: "), " ")[[1]])
+m <- matrix(vals, nrow=3)
+cat("Row Sums:\n")
+print(rowSums(m))
+cat("Column Sums:\n")
+print(colSums(m))
+
+# ---
+
+# 13b) Transpose
+
+cat("Transpose of Matrix:\n")
+print(t(m))

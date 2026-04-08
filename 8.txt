@@ -1,0 +1,13 @@
+# 8a) Create Factor Variable
+
+edu <- factor(strsplit(readline("Enter education levels (space-separated): "), " ")[[1]])
+print(edu)
+
+# ---
+
+# 8b) Levels and Frequency Table
+
+cat("Levels:\n")
+print(levels(edu))
+cat("Frequency Table:\n")
+print(table(edu))

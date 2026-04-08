@@ -1,0 +1,14 @@
+# 9a) Read CSV File
+
+file <- readline("Enter file name: ")
+data <- read.csv(file)
+cat("File read successfully.\n")
+
+# ---
+
+# 9b) Display First Six Rows and Structure
+
+cat("First Six Rows:\n")
+print(head(data))
+cat("\nStructure:\n")
+str(data)

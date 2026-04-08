@@ -1,0 +1,15 @@
+# 10a) Generate a Bar Chart for Sales Data
+
+sales <- as.numeric(strsplit(readline("Enter sales values (space-separated): "), " ")[[1]])
+barplot(sales, col="steelblue")
+
+# ---
+
+# 10b) Add Title and Axis Labels to Bar Chart
+
+barplot(sales,
+        main="Sales",
+        xlab="Products",
+        ylab="Values",
+        col="steelblue",
+        border="black")

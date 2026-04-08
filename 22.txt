@@ -1,0 +1,16 @@
+# 22a) Vector Arithmetic Operations
+
+a <- as.numeric(strsplit(readline("Enter vector A: "), " ")[[1]])
+b <- as.numeric(strsplit(readline("Enter vector B: "), " ")[[1]])
+cat("Add:", a + b, "\n")
+cat("Sub:", a - b, "\n")
+cat("Mul:", a * b, "\n")
+cat("Div:", a / b, "\n")
+
+# ---
+
+# 22b) Even Numbers
+
+n <- as.integer(readline("Enter limit: "))
+nums <- 1:n
+print(nums[nums %% 2 == 0])

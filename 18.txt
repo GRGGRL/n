@@ -1,0 +1,12 @@
+# 18a) Extract Domain Names from Email Addresses
+
+emails <- strsplit(readline("Enter emails (space-separated): "), " ")[[1]]
+cat("Domains:\n")
+print(sub(".*@", "", emails))
+
+# ---
+
+# 18b) Filter Gmail Addresses
+
+cat("Gmail Addresses:\n")
+print(emails[grepl("gmail.com", emails)])

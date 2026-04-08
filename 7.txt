@@ -1,0 +1,16 @@
+# 7a) Histogram of Sepal Length (iris dataset)
+
+hist(iris$Sepal.Length,
+     main="Histogram of Sepal Length",
+     xlab="Sepal Length",
+     col="steelblue")
+
+# ---
+
+# 7b) Boxplot of Petal Length by Species
+
+boxplot(Petal.Length ~ Species, data=iris,
+        main="Petal Length by Species",
+        xlab="Species",
+        ylab="Petal Length",
+        col=c("lightblue","lightgreen","lightyellow"))

@@ -1,0 +1,11 @@
+# 21a) Count of Cylinders in mtcars Dataset
+
+cat("Cylinder Frequency Table:\n")
+print(table(mtcars$cyl))
+
+# ---
+
+# 21b) Average MPG by Cylinder Count
+
+cat("Average MPG by Cylinder:\n")
+print(aggregate(mpg ~ cyl, data=mtcars, mean))

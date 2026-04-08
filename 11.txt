@@ -1,0 +1,24 @@
+# 11a) Create Student Dataset with Marks in Three Subjects
+
+n <- 5
+name <- sub1 <- sub2 <- sub3 <- c()
+for(i in 1:n){
+  name[i] <- readline("Name: ")
+  sub1[i] <- as.numeric(readline("Sub1: "))
+  sub2[i] <- as.numeric(readline("Sub2: "))
+  sub3[i] <- as.numeric(readline("Sub3: "))
+}
+students <- data.frame(name, sub1, sub2, sub3)
+cat("Student Dataset:\n")
+print(students)
+
+# ---
+
+# 11b) Calculate Total, Percentage, and Grade
+
+students$total      <- rowSums(students[, 2:4])
+students$percentage <- students$total / 3
+students$grade      <- ifelse(students$percentage >= 80, "A",
+                       ifelse(students$percentage >= 60, "B", "C"))
+cat("\nStudent Results with Grade:\n")
+print(students)

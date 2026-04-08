@@ -1,0 +1,13 @@
+# 4a) Generate Random Numbers from Normal Distribution
+
+n <- as.integer(readline("Enter count: "))
+x <- rnorm(n)
+cat("Generated", n, "random numbers:\n")
+print(round(x, 4))
+
+# ---
+
+# 4b) Calculate Mean and Standard Deviation
+
+cat("Mean:", mean(x), "\n")
+cat("Standard Deviation:", sd(x), "\n")

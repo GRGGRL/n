@@ -1,0 +1,12 @@
+# 23a) Demonstrate the aggregate() Function
+# (Assumes emp data frame exists with Dept and Salary columns)
+
+cat("Total Salary by Department:\n")
+print(aggregate(Salary ~ Dept, data=emp, sum))
+
+# ---
+
+# 23b) Calculate Average Salary for Each Department
+
+cat("Average Salary by Department:\n")
+print(aggregate(Salary ~ Dept, data=emp, mean))

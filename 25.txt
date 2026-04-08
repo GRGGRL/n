@@ -1,0 +1,18 @@
+# 25a) Create Data Frame
+
+RollNo <- 1:5
+Name  <- c()
+Marks <- c()
+for(i in 1:5){
+  Name[i]  <- readline(paste("Enter name", i, ": "))
+  Marks[i] <- as.numeric(readline(paste("Enter marks", i, ": ")))
+}
+df <- data.frame(RollNo, Name, Marks)
+print(df)
+
+# ---
+
+# 25b) Structure and Summary
+
+str(df)
+summary(df)

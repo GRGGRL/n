@@ -1,0 +1,18 @@
+# 3a) Create Product Data Frame
+
+n <- as.integer(readline("Enter number of products: "))
+name <- quantity <- price <- c()
+for(i in 1:n){
+  name[i]     <- readline("Name: ")
+  quantity[i] <- as.numeric(readline("Quantity: "))
+  price[i]    <- as.numeric(readline("Price: "))
+}
+products <- data.frame(name, quantity, price)
+print(products)
+
+# ---
+
+# 3b) Calculate Total Sales
+
+products$total <- products$quantity * products$price
+print(products)

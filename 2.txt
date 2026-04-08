@@ -1,0 +1,16 @@
+# 2a) Create List
+
+name  <- readline("Enter name: ")
+roll  <- as.integer(readline("Enter roll no: "))
+marks <- as.numeric(strsplit(readline("Enter 3 marks: "), " ")[[1]])
+student <- list(Name=name, RollNo=roll, Marks=marks)
+print(student$Name)
+print(student$RollNo)
+print(student$Marks)
+
+# ---
+
+# 2b) Length of List
+
+cat("Length:", length(student), "\n")
+print(student)

@@ -1,0 +1,10 @@
+# 19a) Create a Histogram
+
+x <- as.numeric(strsplit(readline("Enter numbers (space-separated): "), " ")[[1]])
+hist(x, main="Histogram", xlab="Values", col="steelblue")
+
+# ---
+
+# 19b) Create a Boxplot
+
+boxplot(x, main="Boxplot", ylab="Values", col="lightgreen")

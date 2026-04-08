@@ -1,0 +1,12 @@
+# 24a) Count Numbers Greater Than 50
+
+x <- as.numeric(strsplit(readline("Enter 20 numbers (space-separated): "), " ")[[1]])
+cat("Count > 50:", sum(x > 50), "\n")
+
+# ---
+
+# 24b) Replace Numbers Greater Than 50 with NA
+
+x[x > 50] <- NA
+cat("Vector after replacing values > 50 with NA:\n")
+print(x)
